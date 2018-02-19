@@ -1,1 +1,3 @@
-Welcome to the jamel931.github.io wiki!
+# ![Top Ten Animations](https://github.com/jamel931/jamel931.github.io/blob/master/assets/HeaderWebPage.png)  #
+# Welcome To Top Ten Animations @https://jamel931.github.io WIKI Page #
+## Top Ten Animations Was Started By James Miller As Hobby Witch Grew Into A Love For Video Editing And Animation. And Developed Into Green Screen Effect Making And Eventually Web Development. What Is So Amazing About Video Editing Animation Green Screen Effects And 3D Modeling , I Find That It Is The Available Free Software And Available Information On How To Start From Knowing Nothing And With In A Month Are Two Being Able To Make Your Own Animations And Videos And Special Effects . And All This Free Information Available On How To On The Web . This Web Site Is Design To Give You The Bare Bones Software And Some Free Video Tutorials To Get Started. ##  
